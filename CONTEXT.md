@@ -77,16 +77,17 @@ The external fetch broker intended to perform raw or rendered data collection fo
 _Avoid_: Browser, scraper
 <!-- janitor:begin:branches -->
 ## Branch and Worktree Review
-Base: refs/remotes/origin/main @ 6da9e0d5b47f825141b1e8973f8e78ba325b8ecf
+Base: refs/remotes/origin/main @ 6c0262b0909c6c52d0445bfc7ac2490db59223f9
 Freshness: current
 
 | Branch | Class | Sources | Merged | Ahead/behind | Worktree | Evidence |
 | --- | --- | --- | --- | --- | --- | --- |
-| auto-wip/20260912-210939 | abandoned_auto_wip | local | yes | +0/-3 | unattached | subject: Merge pull request #14 from Khamel83/codex/tix-profile-preferences |
-| auto-wip/20260914-100623 | abandoned_auto_wip | local | yes | +0/-3 | unattached | subject: Merge pull request #14 from Khamel83/codex/tix-profile-preferences |
-| codex/argus-live-integration | active | local, origin/codex/argus-live-integration | yes | +0/-1 | dirty | subject: Fix Tix Argus raw fetch contract |
-| codex/tix-complete-product-loop | stale | local, origin/codex/tix-complete-product-loop | no | +1/-6 | unattached | subject: Complete local product loop prototype; paths: .env.example, .github/workflows/test.yml, README.md, docker-compose.yml, docs/AUDIT.md |
-| codex/tix-repo-cleanup-20260729 | stale | origin/codex/tix-repo-cleanup-20260729 | no | +1/-10 | unattached | subject: chore: normalize tix repository root; paths: .env.example, .gitignore, CONTEXT.md, Dockerfile, GitHub/tix/.env.example |
-| codex/maya-1559ea9e70f6 | stale | origin/codex/maya-1559ea9e70f6 | no | +2/-11 | unattached | subject: fix: bound scheduled SeatGeek pagination; paths: GitHub/tix/README.md, GitHub/tix/tests/test_seatgeek_discovery.py, GitHub/tix/ticket_sniper/config.py, GitHub/tix/ticket_sniper/discovery/seatgeek.py, GitHub/tix/ticket_sniper/scheduler/engine.py |
-| main | stale | local, origin/main | yes | +0/-3 | clean | subject: Merge pull request #14 from Khamel83/codex/tix-profile-preferences |
+| auto-wip/20260912-210939 | abandoned_auto_wip | local | yes | +0/-5 | unattached | subject: Merge pull request #14 from Khamel83/codex/tix-profile-preferences |
+| auto-wip/20260914-100623 | abandoned_auto_wip | local | yes | +0/-5 | unattached | subject: Merge pull request #14 from Khamel83/codex/tix-profile-preferences |
+| codex/argus-live-integration | active | local, origin/codex/argus-live-integration | yes | +0/-3 | dirty | subject: Fix Tix Argus raw fetch contract |
+| codex/tix-complete-product-loop | stale | local, origin/codex/tix-complete-product-loop | no | +1/-8 | unattached | subject: Complete local product loop prototype; paths: .env.example, .github/workflows/test.yml, README.md, docker-compose.yml, docs/AUDIT.md |
+| codex/tix-repo-cleanup-20260729 | stale | origin/codex/tix-repo-cleanup-20260729 | no | +1/-12 | unattached | subject: chore: normalize tix repository root; paths: .env.example, .gitignore, CONTEXT.md, Dockerfile, GitHub/tix/.env.example |
+| codex/maya-1559ea9e70f6 | stale | origin/codex/maya-1559ea9e70f6 | no | +2/-13 | unattached | subject: fix: bound scheduled SeatGeek pagination; paths: GitHub/tix/README.md, GitHub/tix/tests/test_seatgeek_discovery.py, GitHub/tix/ticket_sniper/config.py, GitHub/tix/ticket_sniper/discovery/seatgeek.py, GitHub/tix/ticket_sniper/scheduler/engine.py |
+| janitor/docs-6da9e0d5b47f825141b1e8973f8e78ba325b8ecf | active | origin/janitor/docs-6da9e0d5b47f825141b1e8973f8e78ba325b8ecf | yes | +0/-1 | unattached | subject: docs: reconcile repository context and TODOs |
+| main | stale | local, origin/main | yes | +0/-5 | clean | subject: Merge pull request #14 from Khamel83/codex/tix-profile-preferences |
 <!-- janitor:end:branches -->
